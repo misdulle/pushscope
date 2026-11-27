@@ -1,0 +1,100 @@
+{
+  "image": "sim_strip_portrait.png",
+  "size_px": [
+    480,
+    640
+  ],
+  "orientation": "portrait: camera VGA frame turned 90 deg; strip runs along the 640 px axis",
+  "px_per_mm": 21.3333,
+  "cell_px": 23.111,
+  "code_width_px": 277.33,
+  "code_height_px": 42.67,
+  "code_pitch_px": 181.33,
+  "reading_point_row": 320.0,
+  "true_sector_below_reading_point_side": 150,
+  "true_fraction_K_to_K_plus_1": 0.37,
+  "true_ha_minutes": 751.85,
+  "tilt_deg_ccw": 1.0,
+  "tilt_note": "rows shift by x*sin(tilt) across the image; a decoder should measure marker rows at the marker column and cope with the tilt",
+  "blur_sigma_px": 0.9,
+  "noise_sigma_gray": 3.0,
+  "white_level_centre_approx": 217.0,
+  "ink_level_approx": 24.3,
+  "visible_codes": [
+    {
+      "sector": 148,
+      "top_edge_row_before_tilt": -109.76,
+      "bits_msb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "sector": 149,
+      "top_edge_row_before_tilt": 71.57,
+      "bits_msb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sector": 150,
+      "top_edge_row_before_tilt": 252.91,
+      "bits_msb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "sector": 151,
+      "top_edge_row_before_tilt": 434.24,
+      "bits_msb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "sector": 152,
+      "top_edge_row_before_tilt": 615.57,
+      "bits_msb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
